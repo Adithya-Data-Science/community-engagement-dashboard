@@ -1,0 +1,276 @@
+{
+  "dataset": "sklearn.datasets.load_digits (UCI Optical Recognition of Handwritten Digits test-set copy)",
+  "seed": 42,
+  "split": {
+    "train": 1078,
+    "validation": 359,
+    "test": 360
+  },
+  "validation_tuning": [
+    {
+      "candidate": "logistic_C0.1",
+      "validation_score": 0.7641734005356554,
+      "macro_f1": 0.9412584591814577,
+      "shift_accuracy": 0.35097493036211697
+    },
+    {
+      "candidate": "aug_logistic_C0.1",
+      "validation_score": 0.8740871077827761,
+      "macro_f1": 0.92637195262243,
+      "shift_accuracy": 0.7520891364902507
+    },
+    {
+      "candidate": "logistic_C1",
+      "validation_score": 0.7909302867170737,
+      "macro_f1": 0.9579943212551909,
+      "shift_accuracy": 0.4011142061281337
+    },
+    {
+      "candidate": "aug_logistic_C1",
+      "validation_score": 0.8780632384500424,
+      "macro_f1": 0.9153390473679476,
+      "shift_accuracy": 0.7910863509749304
+    },
+    {
+      "candidate": "logistic_C3",
+      "validation_score": 0.7924135760247544,
+      "macro_f1": 0.955338136859876,
+      "shift_accuracy": 0.41225626740947074
+    },
+    {
+      "candidate": "aug_logistic_C3",
+      "validation_score": 0.8827178891698445,
+      "macro_f1": 0.9184071715558065,
+      "shift_accuracy": 0.7994428969359332
+    },
+    {
+      "candidate": "logistic_C10",
+      "validation_score": 0.7929555644147861,
+      "macro_f1": 0.9525310291480631,
+      "shift_accuracy": 0.4206128133704735
+    },
+    {
+      "candidate": "aug_logistic_C10",
+      "validation_score": 0.8840245823154533,
+      "macro_f1": 0.9214676683296767,
+      "shift_accuracy": 0.7966573816155988
+    },
+    {
+      "candidate": "aug_mlp_32",
+      "validation_score": 0.9587744293819638,
+      "macro_f1": 0.9637883810112416,
+      "shift_accuracy": 0.947075208913649
+    },
+    {
+      "candidate": "aug_mlp_48",
+      "validation_score": 0.9591547120024884,
+      "macro_f1": 0.9607502650572755,
+      "shift_accuracy": 0.9554317548746518
+    }
+  ],
+  "selected_candidate": "aug_mlp_48",
+  "test_status": "Exploratory rerun: initial test metrics were inspected before deciding to add shift augmentation; new independent device data is required.",
+  "threshold_validation": {
+    "threshold": 0.8400000000000003,
+    "coverage": 0.947075208913649,
+    "accepted_accuracy": 0.9852941176470589,
+    "accepted_n": 340
+  },
+  "validation_gate_pass": true,
+  "models": [
+    {
+      "model": "Majority baseline",
+      "accuracy": 0.10277777777777777,
+      "balanced_accuracy": 0.1,
+      "macro_f1": 0.01863979848866499,
+      "json_bytes": null
+    },
+    {
+      "model": "Selected float32",
+      "accuracy": 0.9805555555555555,
+      "balanced_accuracy": 0.9803174603174603,
+      "macro_f1": 0.9804105279588873,
+      "json_bytes": 70715,
+      "python_median_ms": 0.115419,
+      "python_p95_ms": 0.3113029499999998,
+      "coverage": 0.9638888888888889,
+      "accepted_accuracy": 0.9884726224783862,
+      "accepted_n": 347
+    },
+    {
+      "model": "Selected int8 weights",
+      "accuracy": 0.9777777777777777,
+      "balanced_accuracy": 0.9776147576147576,
+      "macro_f1": 0.9776746989621887,
+      "json_bytes": 14400,
+      "python_median_ms": 0.13682149999999998,
+      "python_p95_ms": 0.38220299999999985,
+      "coverage": 0.9638888888888889,
+      "accepted_accuracy": 0.9884726224783862,
+      "accepted_n": 347
+    }
+  ],
+  "accuracy_95pct_wilson_interval": [
+    0.9567686710641643,
+    0.9886977077116545
+  ],
+  "stress_tests": {
+    "gaussian_noise_sigma_2_accuracy": 0.9277777777777778,
+    "one_pixel_right_shift_accuracy": 0.9638888888888889,
+    "blank_rejected_by_input_guard": true
+  },
+  "gates": {
+    "accuracy": true,
+    "macro_f1": true,
+    "accepted_accuracy": true,
+    "coverage": true,
+    "json_bytes": true,
+    "python_p95_ms": true,
+    "noise_accuracy": true,
+    "shift_accuracy": true,
+    "blank_rejected": true
+  },
+  "gate_targets": {
+    "accuracy": 0.95,
+    "macro_f1": 0.95,
+    "accepted_accuracy": 0.98,
+    "coverage": 0.8,
+    "json_bytes": 16000,
+    "python_p95_ms": 10,
+    "noise_accuracy": 0.9,
+    "shift_accuracy": 0.85,
+    "blank_rejected": true
+  },
+  "recommendation": "advance to restricted device pilot",
+  "accuracy_difference_int8_minus_float": -0.002777777777777768,
+  "payload_reduction_pct": 79.63656932758255,
+  "confusion_matrix": [
+    [
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      33,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      35,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      34,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      33
+    ]
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "x86_64"
+  }
+}

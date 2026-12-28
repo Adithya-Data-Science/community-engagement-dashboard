@@ -1,0 +1,9 @@
+{
+  "runtime": "v24.24.0",
+  "platform": "linux",
+  "architecture": "x64",
+  "iterations": 5000,
+  "median_ms": 0.00615799999999922,
+  "p95_ms": 0.0068529999999924485,
+  "scope": "Node.js CPU inference only; 10 public test examples repeated; not mobile or end-to-end UX latency"
+}

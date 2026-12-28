@@ -1,0 +1,86 @@
+{
+  "study_date": "2026-12-28",
+  "description": "Independent illustrative consumer-device technology scouting case. Source claims describe documented capabilities; all scores, costs, capacity, proposed use cases, pilot metrics and partnership routes are analyst hypotheses, not company data.",
+  "criteria": [
+    {"id":"fit","name":"Product fit","weight":25,"definition":"Plausible fit with a specific consumer workflow; 1 = weak fit, 5 = compelling fit hypothesis."},
+    {"id":"feasibility","name":"Technical feasibility","weight":25,"definition":"Documented capability and apparent implementation effort; 1 = unproven, 5 = accessible documented path."},
+    {"id":"value","name":"Potential user value","weight":20,"definition":"Hypothesized incremental utility over current workflow; 1 = little plausible value, 5 = strong plausible value."},
+    {"id":"readiness","name":"Pilot readiness","weight":15,"definition":"Ability to define a bounded experiment with evidence; 1 = major prerequisites, 5 = clear test plan and available tooling."},
+    {"id":"risk","name":"Risk manageability","weight":15,"definition":"Higher is better; 1 = significant unresolved privacy/safety/dependency risks, 5 = relatively manageable risks with controls."}
+  ],
+  "default_constraints": {"budget_kusd":180,"engineer_weeks":30,"max_projects":3,"max_sensitive":1,"minimum_risk_score":2,"diverse_surfaces":true},
+  "opportunities": [
+    {
+      "id":"ink","name":"Offline handwritten note input","surface":"Mobile / tablet","technology":"Digital ink recognition",
+      "source_url":"https://developers.google.com/ml-kit/vision/digital-ink-recognition/",
+      "documented_capability":"Google documents offline handwriting and gesture recognition on Android and iOS after required models are available.",
+      "hypothesis":"Enable a private short-number input workflow for stylus notes; prototype a narrowly scoped local classifier and benchmark native inputs.",
+      "scores":{"fit":5,"feasibility":5,"value":3,"readiness":5,"risk":4},
+      "rationale":{"fit":"Concrete tablet/stylus workflow.","feasibility":"Documented offline mobile recognition path.","value":"May reduce friction, but native keyboards already exist.","readiness":"Small benchmarkable single-digit task.","risk":"Local inference and confirmation can reduce privacy and error risks."},
+      "cost_kusd":55,"engineer_weeks":9,"sensitive":false,"route":"Internal build / academic usability study",
+      "partner_hypothesis":"University HCI or applied ML lab with device user-testing capability; no actual engagement.",
+      "gate_metric":"At least 95% independent digit accuracy and 98% accepted accuracy at 80% coverage; completion time versus native input.",
+      "risk_control":"Use non-sensitive test digits, confirm all suggestions, assess device performance and independent-user accuracy."
+    },
+    {
+      "id":"ocr","name":"Local camera document capture","surface":"Mobile / tablet","technology":"On-device OCR",
+      "source_url":"https://developers.google.com/ml-kit/vision/text-recognition/v2",
+      "documented_capability":"ML Kit describes text extraction from images across multiple scripts, plus text structure and bounding information.",
+      "hypothesis":"Convert ordinary shopping lists and non-sensitive labels into editable notes without uploading images.",
+      "scores":{"fit":5,"feasibility":5,"value":4,"readiness":4,"risk":3},
+      "rationale":{"fit":"Camera and notes are complementary mobile functions.","feasibility":"Existing documented text-recognition SDK.","value":"Could reduce transcription, though existing tools compete.","readiness":"Controlled image/correction benchmark possible.","risk":"Images may capture personal information; requires local controls."},
+      "cost_kusd":65,"engineer_weeks":10,"sensitive":true,"route":"SDK evaluation / internal integration",
+      "partner_hypothesis":"OCR vendor or university multilingual vision lab; no actual engagement.",
+      "gate_metric":"Character error rate below 5% on consented target-language labels and user correction time below manual entry.",
+      "risk_control":"Use public labels or consented test images; no capture logging; crop and confirm before saving."
+    },
+    {
+      "id":"speech","name":"Offline voice note transcription","surface":"Mobile / tablet","technology":"Local automatic speech recognition",
+      "source_url":"https://github.com/ggml-org/whisper.cpp",
+      "documented_capability":"whisper.cpp documents CPU inference, quantization and Android/iOS support for an automatic speech recognition model.",
+      "hypothesis":"Transcribe user-created voice notes during low-connectivity periods with optional local-only processing.",
+      "scores":{"fit":5,"feasibility":4,"value":4,"readiness":3,"risk":2},
+      "rationale":{"fit":"Voice input is directly relevant to mobile notes.","feasibility":"Published local implementation; hardware performance unknown.","value":"Offline transcription may help in low-connectivity contexts.","readiness":"Requires accent, noise, battery and real-time evaluation.","risk":"Audio is sensitive and may include bystanders."},
+      "cost_kusd":90,"engineer_weeks":15,"sensitive":true,"route":"Open-source evaluation / speech research collaboration",
+      "partner_hypothesis":"Speech-language research lab or edge inference vendor; no actual engagement.",
+      "gate_metric":"Word error rate below 15% on consented target conditions; real-time factor below 1; device thermal and battery checks.",
+      "risk_control":"Explicit recording consent, local-only handling, visible recording indicator, deletion controls."
+    },
+    {
+      "id":"tinyml","name":"Wearable gesture/context inference","surface":"Wearable","technology":"Microcontroller ML",
+      "source_url":"https://github.com/tensorflow/tflite-micro",
+      "documented_capability":"TensorFlow Lite Micro documents ML inference for microcontrollers and DSPs with constrained memory.",
+      "hypothesis":"Recognize limited non-medical wrist gestures for accessible navigation using low-power sensors.",
+      "scores":{"fit":4,"feasibility":3,"value":4,"readiness":3,"risk":4},
+      "rationale":{"fit":"A wearable-specific hands-free workflow.","feasibility":"Runtime exists; sensor data, model and device integration unverified.","value":"Could reduce reliance on touch interactions.","readiness":"Needs independent gesture data and power instrumentation.","risk":"Limited non-medical gestures reduce safety exposure; consent still needed."},
+      "cost_kusd":75,"engineer_weeks":13,"sensitive":false,"route":"Academic embedded-ML pilot",
+      "partner_hypothesis":"Embedded systems or wearable interaction lab; no actual engagement.",
+      "gate_metric":"At least 90% user-separated gesture F1, false-trigger rate below 1 per hour and measured power budget.",
+      "risk_control":"Opt-in non-health sensor experiments, no identity inference, easy gesture disable control."
+    },
+    {
+      "id":"matter","name":"Cross-device smart-home setup","surface":"Smart home","technology":"Matter interoperability",
+      "source_url":"https://csa-iot.org/all-solutions/matter/",
+      "documented_capability":"The Connectivity Standards Alliance describes a smart-home interoperability standard, SDK, and supported device categories.",
+      "hypothesis":"Reduce setup friction for an illustrative cross-vendor lighting and plug commissioning flow.",
+      "scores":{"fit":5,"feasibility":4,"value":4,"readiness":4,"risk":3},
+      "rationale":{"fit":"Clear smart-home onboarding workflow.","feasibility":"Published standard and SDK, actual supported hardware must be checked.","value":"Potentially reduces setup complexity; needs competitor baseline.","readiness":"Bounded commissioning tests with representative devices.","risk":"Network access and security/certification make integration nontrivial."},
+      "cost_kusd":70,"engineer_weeks":11,"sensitive":false,"route":"Standards ecosystem / device integration pilot",
+      "partner_hypothesis":"Interoperability test lab or certified device vendor; no actual engagement.",
+      "gate_metric":"At least 95% successful onboarding across specified device matrix and median setup time improvement against baseline.",
+      "risk_control":"Use test network and non-critical devices; verify credentials, certification and reset flows."
+    },
+    {
+      "id":"vision","name":"Local visual object assistance","surface":"Mobile / tablet","technology":"Object detection and tracking",
+      "source_url":"https://developers.google.com/ml-kit/vision/object-detection/",
+      "documented_capability":"Google documents on-device detection and tracking of objects in images and camera streams, with optional classification.",
+      "hypothesis":"Identify ordinary household objects locally for an accessible organization workflow; not safety-critical guidance.",
+      "scores":{"fit":4,"feasibility":4,"value":3,"readiness":3,"risk":2},
+      "rationale":{"fit":"Plausible camera and accessibility workflow.","feasibility":"Documented API but object coverage must be established.","value":"Existing visual search may already solve many tasks.","readiness":"Needs diverse object and environment testing.","risk":"Camera data, false detections and possible unintended use."},
+      "cost_kusd":80,"engineer_weeks":12,"sensitive":true,"route":"Vendor evaluation / accessibility research",
+      "partner_hypothesis":"Computer vision or accessibility lab; no actual engagement.",
+      "gate_metric":"At least 90% precision on specified non-critical objects and accessible fallback; measure latency on representative devices.",
+      "risk_control":"No person identification; no safety claims; local processing and user confirmation."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+opportunity,case,eligible_users,adoption,monthly_tasks,seconds_saved,setup_attempts,support_rate_reduction,support_cost_usd,pilot_cost_usd,annual_user_hours_saved,annual_support_cost_avoided_usd,net_support_cost_avoided_less_pilot_usd,break_even_setup_attempts
+ink,low,50000,0.05,8,2,0,0,0,55000,133.33,,,
+ink,base,250000,0.12,20,5,0,0,0,55000,10000.0,,,
+ink,high,1000000,0.25,30,10,0,0,0,55000,250000.0,,,
+matter,low,0,0,0,0,25000,0.01,5,70000,,1250.0,-68750.0,1400000.0
+matter,base,0,0,0,0,100000,0.03,10,70000,,30000.0,-40000.0,233333.33
+matter,high,0,0,0,0,500000,0.05,15,70000,,375000.0,305000.0,93333.33

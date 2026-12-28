@@ -1,0 +1,231 @@
+{
+  "dataset": "sklearn.datasets.load_digits (UCI Optical Recognition of Handwritten Digits test-set copy)",
+  "seed": 42,
+  "split": {
+    "train": 1078,
+    "validation": 359,
+    "test": 360
+  },
+  "validation_tuning": [
+    {
+      "C": 0.1,
+      "macro_f1": 0.9412584591814577
+    },
+    {
+      "C": 1,
+      "macro_f1": 0.9579943212551909
+    },
+    {
+      "C": 3,
+      "macro_f1": 0.955338136859876
+    },
+    {
+      "C": 10,
+      "macro_f1": 0.9525310291480631
+    }
+  ],
+  "chosen_C": 1,
+  "threshold_validation": {
+    "threshold": 0.53,
+    "coverage": 0.947075208913649,
+    "accepted_accuracy": 0.9823529411764705,
+    "accepted_n": 340
+  },
+  "validation_gate_pass": true,
+  "models": [
+    {
+      "model": "Majority baseline",
+      "accuracy": 0.10277777777777777,
+      "balanced_accuracy": 0.1,
+      "macro_f1": 0.01863979848866499,
+      "json_bytes": null
+    },
+    {
+      "model": "Float32 logistic",
+      "accuracy": 0.9555555555555556,
+      "balanced_accuracy": 0.9553045903045903,
+      "macro_f1": 0.9555211335459697,
+      "json_bytes": 12620,
+      "python_median_ms": 0.027545,
+      "python_p95_ms": 0.09935229999999998,
+      "coverage": 0.9388888888888889,
+      "accepted_accuracy": 0.9822485207100592,
+      "accepted_n": 338
+    },
+    {
+      "model": "Int8-weight logistic",
+      "accuracy": 0.9555555555555556,
+      "balanced_accuracy": 0.9553045903045903,
+      "macro_f1": 0.9555211335459697,
+      "json_bytes": 2516,
+      "python_median_ms": 0.032015,
+      "python_p95_ms": 0.09955269999999998,
+      "coverage": 0.9388888888888889,
+      "accepted_accuracy": 0.9822485207100592,
+      "accepted_n": 338
+    }
+  ],
+  "accuracy_95pct_wilson_interval": [
+    0.9290305459447615,
+    0.9724606524228799
+  ],
+  "stress_tests": {
+    "gaussian_noise_sigma_2_accuracy": 0.9416666666666667,
+    "one_pixel_right_shift_accuracy": 0.39166666666666666,
+    "blank_rejected_by_input_guard": true
+  },
+  "gates": {
+    "accuracy": true,
+    "macro_f1": true,
+    "accepted_accuracy": true,
+    "coverage": true,
+    "json_bytes": true,
+    "python_p95_ms": true,
+    "noise_accuracy": true,
+    "shift_accuracy": false,
+    "blank_rejected": true
+  },
+  "gate_targets": {
+    "accuracy": 0.95,
+    "macro_f1": 0.95,
+    "accepted_accuracy": 0.98,
+    "coverage": 0.8,
+    "json_bytes": 16000,
+    "python_p95_ms": 10,
+    "noise_accuracy": 0.9,
+    "shift_accuracy": 0.85,
+    "blank_rejected": true
+  },
+  "recommendation": "conditional iteration; fix failed gates before device pilot",
+  "accuracy_difference_int8_minus_float": 0.0,
+  "payload_reduction_pct": 80.06339144215531,
+  "confusion_matrix": [
+    [
+      34,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      34,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      33,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      4,
+      0,
+      31
+    ]
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "x86_64"
+  }
+}

@@ -1,0 +1,43 @@
+scenario,rank,id,opportunity,score_0_100
+balanced,1,ink,Offline handwritten note input,89.0
+balanced,2,ocr,Local camera document capture,87.0
+balanced,3,matter,Cross-device smart-home setup,82.0
+balanced,4,speech,Offline voice note transcription,76.0
+balanced,5,tinyml,Wearable gesture/context inference,72.0
+balanced,6,vision,Local visual object assistance,67.0
+feasibility_first,1,ink,Offline handwritten note input,92.0
+feasibility_first,2,ocr,Local camera document capture,90.0
+feasibility_first,3,matter,Cross-device smart-home setup,82.0
+feasibility_first,4,speech,Offline voice note transcription,77.0
+feasibility_first,5,vision,Local visual object assistance,70.0
+feasibility_first,6,tinyml,Wearable gesture/context inference,69.0
+risk_first,1,ink,Offline handwritten note input,88.0
+risk_first,2,ocr,Local camera document capture,82.0
+risk_first,3,matter,Cross-device smart-home setup,78.0
+risk_first,4,tinyml,Wearable gesture/context inference,73.0
+risk_first,5,speech,Offline voice note transcription,69.0
+risk_first,6,vision,Local visual object assistance,62.0
+user_value_first,1,ocr,Local camera document capture,85.0
+user_value_first,2,ink,Offline handwritten note input,82.0
+user_value_first,3,matter,Cross-device smart-home setup,82.0
+user_value_first,4,speech,Offline voice note transcription,77.0
+user_value_first,5,tinyml,Wearable gesture/context inference,74.0
+user_value_first,6,vision,Local visual object assistance,65.0
+lean,1,ink,Offline handwritten note input,89.0
+lean,2,ocr,Local camera document capture,87.0
+lean,3,matter,Cross-device smart-home setup,82.0
+lean,4,speech,Offline voice note transcription,76.0
+lean,5,tinyml,Wearable gesture/context inference,72.0
+lean,6,vision,Local visual object assistance,67.0
+expanded,1,ink,Offline handwritten note input,89.0
+expanded,2,ocr,Local camera document capture,87.0
+expanded,3,matter,Cross-device smart-home setup,82.0
+expanded,4,speech,Offline voice note transcription,76.0
+expanded,5,tinyml,Wearable gesture/context inference,72.0
+expanded,6,vision,Local visual object assistance,67.0
+privacy_strict,1,ink,Offline handwritten note input,89.0
+privacy_strict,2,ocr,Local camera document capture,87.0
+privacy_strict,3,matter,Cross-device smart-home setup,82.0
+privacy_strict,4,speech,Offline voice note transcription,76.0
+privacy_strict,5,tinyml,Wearable gesture/context inference,72.0
+privacy_strict,6,vision,Local visual object assistance,67.0

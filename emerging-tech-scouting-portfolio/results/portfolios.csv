@@ -1,0 +1,8 @@
+scenario,selected_ids,total_score_points,cost_kusd,engineer_weeks,sensitive_count,feasible_portfolios
+balanced,ink;matter,171.0,125,20,0,16
+feasibility_first,ink;matter,174.0,125,20,0,16
+risk_first,ink;matter,166.0,125,20,0,16
+user_value_first,matter;ocr,167.0,135,21,1,16
+lean,ink,89.0,55,9,0,7
+expanded,ink;matter;ocr,258.0,190,30,1,26
+privacy_strict,ink;matter,171.0,125,20,0,7

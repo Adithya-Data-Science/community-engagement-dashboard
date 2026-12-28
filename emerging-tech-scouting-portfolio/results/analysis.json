@@ -1,0 +1,534 @@
+{
+  "scenarios": {
+    "balanced": {
+      "weights": {
+        "fit": 25,
+        "feasibility": 25,
+        "value": 20,
+        "readiness": 15,
+        "risk": 15
+      },
+      "constraints": {
+        "budget_kusd": 180,
+        "engineer_weeks": 30,
+        "max_projects": 3,
+        "max_sensitive": 1,
+        "minimum_risk_score": 2,
+        "diverse_surfaces": true
+      },
+      "ranking": [
+        {
+          "id": "ink",
+          "name": "Offline handwritten note input",
+          "score": 89.0
+        },
+        {
+          "id": "ocr",
+          "name": "Local camera document capture",
+          "score": 87.0
+        },
+        {
+          "id": "matter",
+          "name": "Cross-device smart-home setup",
+          "score": 82.0
+        },
+        {
+          "id": "speech",
+          "name": "Offline voice note transcription",
+          "score": 76.0
+        },
+        {
+          "id": "tinyml",
+          "name": "Wearable gesture/context inference",
+          "score": 72.0
+        },
+        {
+          "id": "vision",
+          "name": "Local visual object assistance",
+          "score": 67.0
+        }
+      ],
+      "portfolio": {
+        "ids": [
+          "ink",
+          "matter"
+        ],
+        "score": 171.0,
+        "cost_kusd": 125,
+        "engineer_weeks": 20,
+        "sensitive_count": 0,
+        "surfaces": 2,
+        "feasible_portfolios": 16,
+        "runner_up": {
+          "ids": [
+            "matter",
+            "ocr"
+          ],
+          "score": 169.0,
+          "cost_kusd": 135,
+          "engineer_weeks": 21,
+          "sensitive_count": 1,
+          "surfaces": 2
+        }
+      }
+    },
+    "feasibility_first": {
+      "weights": {
+        "fit": 20,
+        "feasibility": 40,
+        "value": 15,
+        "readiness": 15,
+        "risk": 10
+      },
+      "constraints": {
+        "budget_kusd": 180,
+        "engineer_weeks": 30,
+        "max_projects": 3,
+        "max_sensitive": 1,
+        "minimum_risk_score": 2,
+        "diverse_surfaces": true
+      },
+      "ranking": [
+        {
+          "id": "ink",
+          "name": "Offline handwritten note input",
+          "score": 92.0
+        },
+        {
+          "id": "ocr",
+          "name": "Local camera document capture",
+          "score": 90.0
+        },
+        {
+          "id": "matter",
+          "name": "Cross-device smart-home setup",
+          "score": 82.0
+        },
+        {
+          "id": "speech",
+          "name": "Offline voice note transcription",
+          "score": 77.0
+        },
+        {
+          "id": "vision",
+          "name": "Local visual object assistance",
+          "score": 70.0
+        },
+        {
+          "id": "tinyml",
+          "name": "Wearable gesture/context inference",
+          "score": 69.0
+        }
+      ],
+      "portfolio": {
+        "ids": [
+          "ink",
+          "matter"
+        ],
+        "score": 174.0,
+        "cost_kusd": 125,
+        "engineer_weeks": 20,
+        "sensitive_count": 0,
+        "surfaces": 2,
+        "feasible_portfolios": 16,
+        "runner_up": {
+          "ids": [
+            "matter",
+            "ocr"
+          ],
+          "score": 172.0,
+          "cost_kusd": 135,
+          "engineer_weeks": 21,
+          "sensitive_count": 1,
+          "surfaces": 2
+        }
+      }
+    },
+    "risk_first": {
+      "weights": {
+        "fit": 20,
+        "feasibility": 20,
+        "value": 15,
+        "readiness": 15,
+        "risk": 30
+      },
+      "constraints": {
+        "budget_kusd": 180,
+        "engineer_weeks": 30,
+        "max_projects": 3,
+        "max_sensitive": 1,
+        "minimum_risk_score": 2,
+        "diverse_surfaces": true
+      },
+      "ranking": [
+        {
+          "id": "ink",
+          "name": "Offline handwritten note input",
+          "score": 88.0
+        },
+        {
+          "id": "ocr",
+          "name": "Local camera document capture",
+          "score": 82.0
+        },
+        {
+          "id": "matter",
+          "name": "Cross-device smart-home setup",
+          "score": 78.0
+        },
+        {
+          "id": "tinyml",
+          "name": "Wearable gesture/context inference",
+          "score": 73.0
+        },
+        {
+          "id": "speech",
+          "name": "Offline voice note transcription",
+          "score": 69.0
+        },
+        {
+          "id": "vision",
+          "name": "Local visual object assistance",
+          "score": 62.0
+        }
+      ],
+      "portfolio": {
+        "ids": [
+          "ink",
+          "matter"
+        ],
+        "score": 166.0,
+        "cost_kusd": 125,
+        "engineer_weeks": 20,
+        "sensitive_count": 0,
+        "surfaces": 2,
+        "feasible_portfolios": 16,
+        "runner_up": {
+          "ids": [
+            "ink",
+            "tinyml"
+          ],
+          "score": 161.0,
+          "cost_kusd": 130,
+          "engineer_weeks": 22,
+          "sensitive_count": 0,
+          "surfaces": 2
+        }
+      }
+    },
+    "user_value_first": {
+      "weights": {
+        "fit": 20,
+        "feasibility": 15,
+        "value": 40,
+        "readiness": 15,
+        "risk": 10
+      },
+      "constraints": {
+        "budget_kusd": 180,
+        "engineer_weeks": 30,
+        "max_projects": 3,
+        "max_sensitive": 1,
+        "minimum_risk_score": 2,
+        "diverse_surfaces": true
+      },
+      "ranking": [
+        {
+          "id": "ocr",
+          "name": "Local camera document capture",
+          "score": 85.0
+        },
+        {
+          "id": "ink",
+          "name": "Offline handwritten note input",
+          "score": 82.00000000000001
+        },
+        {
+          "id": "matter",
+          "name": "Cross-device smart-home setup",
+          "score": 82.0
+        },
+        {
+          "id": "speech",
+          "name": "Offline voice note transcription",
+          "score": 77.0
+        },
+        {
+          "id": "tinyml",
+          "name": "Wearable gesture/context inference",
+          "score": 74.0
+        },
+        {
+          "id": "vision",
+          "name": "Local visual object assistance",
+          "score": 65.0
+        }
+      ],
+      "portfolio": {
+        "ids": [
+          "matter",
+          "ocr"
+        ],
+        "score": 167.0,
+        "cost_kusd": 135,
+        "engineer_weeks": 21,
+        "sensitive_count": 1,
+        "surfaces": 2,
+        "feasible_portfolios": 16,
+        "runner_up": {
+          "ids": [
+            "ink",
+            "matter"
+          ],
+          "score": 164.0,
+          "cost_kusd": 125,
+          "engineer_weeks": 20,
+          "sensitive_count": 0,
+          "surfaces": 2
+        }
+      }
+    },
+    "lean": {
+      "weights": {
+        "fit": 25,
+        "feasibility": 25,
+        "value": 20,
+        "readiness": 15,
+        "risk": 15
+      },
+      "constraints": {
+        "budget_kusd": 100,
+        "engineer_weeks": 18,
+        "max_projects": 3,
+        "max_sensitive": 1,
+        "minimum_risk_score": 2,
+        "diverse_surfaces": true
+      },
+      "ranking": [
+        {
+          "id": "ink",
+          "name": "Offline handwritten note input",
+          "score": 89.0
+        },
+        {
+          "id": "ocr",
+          "name": "Local camera document capture",
+          "score": 87.0
+        },
+        {
+          "id": "matter",
+          "name": "Cross-device smart-home setup",
+          "score": 82.0
+        },
+        {
+          "id": "speech",
+          "name": "Offline voice note transcription",
+          "score": 76.0
+        },
+        {
+          "id": "tinyml",
+          "name": "Wearable gesture/context inference",
+          "score": 72.0
+        },
+        {
+          "id": "vision",
+          "name": "Local visual object assistance",
+          "score": 67.0
+        }
+      ],
+      "portfolio": {
+        "ids": [
+          "ink"
+        ],
+        "score": 89.0,
+        "cost_kusd": 55,
+        "engineer_weeks": 9,
+        "sensitive_count": 0,
+        "surfaces": 1,
+        "feasible_portfolios": 7,
+        "runner_up": {
+          "ids": [
+            "ocr"
+          ],
+          "score": 87.0,
+          "cost_kusd": 65,
+          "engineer_weeks": 10,
+          "sensitive_count": 1,
+          "surfaces": 1
+        }
+      }
+    },
+    "expanded": {
+      "weights": {
+        "fit": 25,
+        "feasibility": 25,
+        "value": 20,
+        "readiness": 15,
+        "risk": 15
+      },
+      "constraints": {
+        "budget_kusd": 240,
+        "engineer_weeks": 40,
+        "max_projects": 3,
+        "max_sensitive": 1,
+        "minimum_risk_score": 2,
+        "diverse_surfaces": true
+      },
+      "ranking": [
+        {
+          "id": "ink",
+          "name": "Offline handwritten note input",
+          "score": 89.0
+        },
+        {
+          "id": "ocr",
+          "name": "Local camera document capture",
+          "score": 87.0
+        },
+        {
+          "id": "matter",
+          "name": "Cross-device smart-home setup",
+          "score": 82.0
+        },
+        {
+          "id": "speech",
+          "name": "Offline voice note transcription",
+          "score": 76.0
+        },
+        {
+          "id": "tinyml",
+          "name": "Wearable gesture/context inference",
+          "score": 72.0
+        },
+        {
+          "id": "vision",
+          "name": "Local visual object assistance",
+          "score": 67.0
+        }
+      ],
+      "portfolio": {
+        "ids": [
+          "ink",
+          "matter",
+          "ocr"
+        ],
+        "score": 258.0,
+        "cost_kusd": 190,
+        "engineer_weeks": 30,
+        "sensitive_count": 1,
+        "surfaces": 2,
+        "feasible_portfolios": 26,
+        "runner_up": {
+          "ids": [
+            "ink",
+            "ocr",
+            "tinyml"
+          ],
+          "score": 248.0,
+          "cost_kusd": 195,
+          "engineer_weeks": 32,
+          "sensitive_count": 1,
+          "surfaces": 2
+        }
+      }
+    },
+    "privacy_strict": {
+      "weights": {
+        "fit": 25,
+        "feasibility": 25,
+        "value": 20,
+        "readiness": 15,
+        "risk": 15
+      },
+      "constraints": {
+        "budget_kusd": 180,
+        "engineer_weeks": 30,
+        "max_projects": 3,
+        "max_sensitive": 0,
+        "minimum_risk_score": 2,
+        "diverse_surfaces": true
+      },
+      "ranking": [
+        {
+          "id": "ink",
+          "name": "Offline handwritten note input",
+          "score": 89.0
+        },
+        {
+          "id": "ocr",
+          "name": "Local camera document capture",
+          "score": 87.0
+        },
+        {
+          "id": "matter",
+          "name": "Cross-device smart-home setup",
+          "score": 82.0
+        },
+        {
+          "id": "speech",
+          "name": "Offline voice note transcription",
+          "score": 76.0
+        },
+        {
+          "id": "tinyml",
+          "name": "Wearable gesture/context inference",
+          "score": 72.0
+        },
+        {
+          "id": "vision",
+          "name": "Local visual object assistance",
+          "score": 67.0
+        }
+      ],
+      "portfolio": {
+        "ids": [
+          "ink",
+          "matter"
+        ],
+        "score": 171.0,
+        "cost_kusd": 125,
+        "engineer_weeks": 20,
+        "sensitive_count": 0,
+        "surfaces": 2,
+        "feasible_portfolios": 7,
+        "runner_up": {
+          "ids": [
+            "ink",
+            "tinyml"
+          ],
+          "score": 161.0,
+          "cost_kusd": 130,
+          "engineer_weeks": 22,
+          "sensitive_count": 0,
+          "surfaces": 2
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "iterations": 1500,
+    "seed": 42,
+    "inclusion_share": {
+      "ink": 0.7193333333333334,
+      "ocr": 0.2806666666666667,
+      "speech": 0.0,
+      "tinyml": 0.002,
+      "matter": 0.998,
+      "vision": 0.0
+    },
+    "top_rank_share": {
+      "ink": 0.714,
+      "ocr": 0.27266666666666667,
+      "speech": 0.0,
+      "tinyml": 0.0,
+      "matter": 0.013333333333333334,
+      "vision": 0.0
+    },
+    "portfolio_frequency": {
+      "ink+matter": 1078,
+      "matter+ocr": 419,
+      "ocr+tinyml": 2,
+      "ink+tinyml": 1
+    }
+  }
+}

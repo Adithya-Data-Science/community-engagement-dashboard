@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scout — Emerging Technology Portfolio</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><div class="brand">SCOUT <span> / </span> TECHNOLOGY PORTFOLIO</div><div class="tag">Illustrative incubation case</div></header>
+<section class="hero"><h1>Which technology should reach pilot first?</h1><p>Explore six documented consumer-device technology opportunities. Set evaluation priorities and resource limits to compare feasible pilot portfolios. Scores and resource estimates are analyst assumptions.</p></section>
+<section class="controls panel"><div class="control-head"><h2>Decision assumptions</h2><button id="reset" type="button">Reset</button></div>
+<div class="preset"><label for="preset">Scenario</label><select id="preset"></select></div>
+<div class="slider-grid" id="weights"></div>
+<div class="slider-grid" id="limits"></div>
+<label class="check"><input type="checkbox" id="diversity" checked> Require different product surfaces when selecting multiple pilots</label>
+<div id="error" role="alert"></div></section>
+<section class="metrics" aria-label="Optimized portfolio"><div class="metric"><span>Selected pilots</span><strong id="count">—</strong></div><div class="metric"><span>Illustrative cost</span><strong id="cost">—</strong></div><div class="metric"><span>Engineer-weeks</span><strong id="weeks">—</strong></div><div class="metric"><span>Total score points</span><strong id="points">—</strong></div></section>
+<div class="split"><section class="panel"><h2>Opportunity ranking</h2><p class="muted">0–100 weighted score; higher is better. A high individual score does not guarantee a feasible selection.</p><div id="ranking"></div></section>
+<section class="panel"><h2>Selected pilot portfolio</h2><div id="portfolio"></div><p class="muted" id="alternatives"></p></section></div>
+<section class="panel evidence"><h2>Evidence & diligence register</h2><p class="muted">Capabilities are paraphrased from public documentation; proposed routes and gates are hypothetical. Expand an opportunity for rationale and controls.</p><div id="evidence"></div></section>
+<section class="panel"><h2>Baseline sensitivity</h2><p class="muted">1,500 seeded perturbations of weights and scores around the default scenario. Selection frequencies are sensitivity diagnostics, not predicted commercial success probabilities. Changing the sliders does not rerun this precomputed analysis.</p><div id="sensitivity"></div></section>
+<footer>Independent AI-assisted portfolio study. No proprietary data, candidate outreach, vendor commitment, real funding or company affiliation.</footer></main>
+<script type="module" src="app.mjs"></script></body></html>

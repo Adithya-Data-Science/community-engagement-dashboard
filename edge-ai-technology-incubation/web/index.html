@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edge Ink | Offline digit recognition</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><div class="brand"><span class="mark"></span>EDGE INK</div><span class="pill">Local inference prototype</span></header>
+<section class="hero"><h1>Handwriting, without sending it away.</h1><p>An independent technology incubation study for compact, offline numeric input on mobile and tablet devices. A browser proof of concept, not a shipping product.</p></section>
+<section class="metrics" aria-label="Experimental results"><div><small>Clean test accuracy</small><strong id="accuracy">—</strong></div><div><small>Quantized JSON size</small><strong id="size">—</strong></div><div><small>Shift stress accuracy</small><strong id="shift">—</strong></div></section>
+<section class="workbench">
+<div class="panel"><div class="panelhead"><h2>Input</h2><button id="clear" class="secondary">Clear</button></div><p>Paint the cells to create a single digit or load an unseen-at-training example.</p>
+<div id="pixel-grid" role="group" aria-label="8 by 8 digit drawing grid"></div>
+<div class="controls"><label for="sample">Test example</label><select id="sample"><option value="">Choose a sample</option></select><button id="run">Recognize digit</button></div></div>
+<div class="panel"><h2>Recognition result</h2><div id="prediction" class="number">—</div><div id="decision" class="status" aria-live="polite">Ready for input</div><p id="confidence">Confidence: —</p><div id="probabilities" aria-label="Class probabilities"></div><div class="confirm"><label for="manual">Confirm or correct digit</label><select id="manual"><option value="">Select digit</option></select><button id="confirm" disabled>Confirm digit</button><div id="confirmed" aria-live="polite"></div></div><p class="note">Model scores are not calibrated probabilities of correctness. Review all recognized digits.</p></div>
+</section>
+<section class="panel detail"><h2>Pilot readiness</h2><p id="recommendation"></p><div id="gates"></div><p class="note">Tests ran on a desktop reference runtime and a public 8×8 handwritten-digit dataset reused during iteration. Mobile device performance, battery, and real stylus input remain unverified.</p></section>
+<footer>Independent portfolio proof of concept · Local browser inference only · No image upload or telemetry.</footer></main>
+<script type="module" src="app.mjs"></script></body></html>
